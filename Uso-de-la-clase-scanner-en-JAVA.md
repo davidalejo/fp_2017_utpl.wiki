@@ -1,0 +1,1 @@
+![](https://www.google.com.ec/search?q=clase+scanner+java&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjvhZPsya7TAhXLRSYKHSJRCsYQ_AUICCgB&biw=1536&bih=758#imgrc=NbEOkJrSBHakhM:)
