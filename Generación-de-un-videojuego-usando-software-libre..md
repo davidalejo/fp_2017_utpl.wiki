@@ -1,0 +1,3 @@
+# Titulo del juego : DONKEY DEAD
+La interfaz del juego consiste en que en el centro del juego existirá un torre por la cual se podrá disparar a cada uno de los monos que aparezcan en pantalla por cada muerte se ira ganando puntos y se perderá cuando el mono se acerque demasiado a la torre. 
+El codigo del juego sera escrito en NOTEPAD ++ o en Sublime text y se ejecutara en pilas-engine tal como lo dispone 
